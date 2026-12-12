@@ -95,14 +95,23 @@ Alle Prompts stehen hier wörtlich und in zeitlicher Reihenfolge.
 **24.** 22:39 · Claude-App
 > Wenn du sowieso alles siehst erstell mir bitte auch das Promptdiary. Es soll einfach meine eingegebenen Prompts beinhalten
 
+**25.** 22:44 · Claude-App
+> Wie kann ich auf Github ein Repository erstellen mit den Dateien die ich gerade habe?
+
+**26.** 22:52 · Claude-App
+> Aber ich soll doch ein repository erstellen?
+
+**27.** 23:11 · Claude-App
+> Ich habs geschafft ich habe das repository erstellt und es sind alle daten drauf
+
 ---
 
 ## 22.11.2026
 
-**25.** IntelliJ
+**28.** 14:57 · IntelliJ
 > hi
 
-**26.** IntelliJ · *mit eingefügter Aufgabenstellung*
+**29.** 14:59 · IntelliJ · *mit eingefügter Aufgabenstellung*
 > Das ist meine nächste Aufgabe für das projekt,
 > Ich habe alles schon fertig eigentlich aber mach das alles außer den Screenshot:
 > Upload your project progress (as zip file or txt with git link).
@@ -116,3 +125,28 @@ Alle Prompts stehen hier wörtlich und in zeitlicher Reihenfolge.
 > manual.md explaining how to interact with the application
 > at least one feature of your description must be implemented (check mark at feature in feature.md)
 > prompt diary
+
+**30.** 15:02 · IntelliJ
+> welche txt file du dummkopf, du kannst das ja trotzdem auf github hochladen
+
+**31.** 15:03 · IntelliJ
+> aso du meinst diese File du dummkopf, die gehört nicht auf github
+
+**32.** 15:05 · Claude-App
+> Passt, du hast alles erledigt stimmts?
+
+---
+
+## 12.12.2026
+
+**33.** 16:31 · Claude-App · *mit eingefügter Aufgabenstellung*
+> Upload your project code (as zip or git link in txt).
+> Upload a short 3 minute video of you using the application showcasing the implemented features.
+> It must include:
+>
+> * at least 5 features must be completed and working
+> * implemented features marked with check mark in features.md
+> * code must compile
+> * prompt diary
+>
+> Das ist die letzte aufgabe, gib mir bitte wieder die datei zum uploaden
